@@ -1,0 +1,14 @@
+# Build artifacts
+*.o
+*.exe
+*.dll
+
+# Devin session files
+.devin/
+
+# Test/temp files
+*.log
+title_*.txt
+wt_*.txt
+noat_output.txt
+test_*.bat
