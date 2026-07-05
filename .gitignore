@@ -3,6 +3,9 @@
 *.exe
 *.dll
 
+# User configuration
+noat.ini
+
 # Test/temp files
 *.log
 title_*.txt

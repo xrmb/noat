@@ -64,6 +64,22 @@ For auto-start scenarios, use `-s` / `--silent` to suppress all output:
 <noat-dir>\noat.exe -s
 ```
 
+## Optional configuration (`noat.ini`)
+
+NOAT looks for a file named `noat.ini` next to `noat.dll` (i.e. in the same directory as `noat.exe`). If it exists, the `[replace]` section is read and applied to the console title in addition to the `Administrator: ` prefix removal.
+
+Example `noat.ini`:
+
+```ini
+[replace]
+foo=bar
+LongProcessName=Short
+```
+
+With this file, a title like `Administrator: LongProcessName: Command Prompt` becomes `Short: Command Prompt`.
+
+A sample file is provided as `noat.ini.example`. Copy or rename it to `noat.ini` and edit the entries.
+
 ## Auto-run on every `cmd.exe` (ANSICON-style)
 
 The same mechanism ANSICON used: NOAT can register itself in `cmd.exe`'s `AutoRun` registry value. This is a per-user setting (`HKCU\Software\Microsoft\Command Processor\AutoRun`) that runs a command every time `cmd.exe` starts.

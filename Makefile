@@ -20,7 +20,7 @@ CXXFLAGS := -O2 -Wall -Wextra -std=c++17
 all: noat.dll noat.exe
 
 noat.dll: noat_dll.o $(MINHOOK_OBJS)
-	$(CXX) -shared -o $@ $^ -Wl,--dll
+	$(CXX) -shared -o $@ $^ -Wl,--dll -static-libgcc -static-libstdc++
 
 noat.exe: noat_exe.o
 	$(CXX) -o $@ $^ -municode -lpsapi
