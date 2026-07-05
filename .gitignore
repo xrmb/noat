@@ -3,9 +3,6 @@
 *.exe
 *.dll
 
-# Devin session files
-.devin/
-
 # Test/temp files
 *.log
 title_*.txt
